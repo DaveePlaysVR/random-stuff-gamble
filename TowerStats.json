@@ -1853,7 +1853,7 @@
             "Y": 0,
             "Z": 0
         },
-        "NoEnemyAttack": false,
+        "NoEnemyAttack": true,
         "Upgrades": [
             {
                 "Price": 0,
