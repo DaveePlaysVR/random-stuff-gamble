@@ -1853,35 +1853,35 @@
             "Y": 0,
             "Z": 0
         },
-        "NoEnemyAttack": true,
+        "NoEnemyAttack": false,
         "Upgrades": [
             {
                 "Price": 0,
                 "Range": 105,
-                "Damage": 100,
+                "Damage": 10000,
                 "Cooldown": 0.05,
                 "Farm": 100
             },
             {
                 "Price": 100,
                 "Range": 150,
-                "Damage": 100,
+                "Damage": 100000,
                 "Cooldown": 0.01,
                 "Farm": 20000
             },
             {
                 "Price": 200,
                 "Range": 200,
-                "Damage": 10000,
+                "Damage": 100000000,
                 "Cooldown": 0.01,
                 "Farm": 400000
             },
             {
                 "Price": 300,
                 "Range": 10000,
-                "Damage": 100,
+                "Damage": 1000000000000000000,
                 "Cooldown": 0.01,
-                "Farm": 60000000
+                "Farm": 6000000
             }
         ]
     },
