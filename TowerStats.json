@@ -1846,7 +1846,7 @@
         "Type": "Farm",
         "Image": "rbxassetid://18363529003",
         "Rarity": "Epic",
-        "PlacePrice": 1000,
+        "PlacePrice": 100,
         "Max": 3,
         "hitboxOffset": {
             "X": 0,
@@ -1857,31 +1857,31 @@
         "Upgrades": [
             {
                 "Price": 0,
-                "Range": 15,
+                "Range": 105,
                 "Damage": 100,
-                "Cooldown": 4,
+                "Cooldown": 0.05,
                 "Farm": 100
             },
             {
-                "Price": 1500,
-                "Range": 15,
+                "Price": 100,
+                "Range": 150,
                 "Damage": 100,
                 "Cooldown": 0.01,
-                "Farm": 200
+                "Farm": 20000
             },
             {
-                "Price": 2000,
-                "Range": 15,
-                "Damage": 100,
+                "Price": 200,
+                "Range": 200,
+                "Damage": 10000,
                 "Cooldown": 0.01,
-                "Farm": 400
+                "Farm": 400000
             },
             {
-                "Price": 3000,
-                "Range": 15,
+                "Price": 300,
+                "Range": 10000,
                 "Damage": 100,
                 "Cooldown": 0.01,
-                "Farm": 600
+                "Farm": 60000000
             }
         ]
     },
