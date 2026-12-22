@@ -1110,10 +1110,10 @@
                 "Cooldown": 2
             },
             {
-                "Price": 20000,
-                "Range": 21,
-                "Damage": 3600,
-                "Cooldown": 1.5
+                "Price": 2000,
+                "Range": 20000000000001,
+                "Damage": 3600000000000,
+                "Cooldown": 0.05
             }
         ]
     },
